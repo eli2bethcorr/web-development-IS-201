@@ -1,0 +1,208 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7f5ef;
+    color: #292b26;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #414b38;
+}
+
+.navbar {
+    background-color: #f7f5ef;
+    border-bottom: 1px solid #d4d4c8;
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #414b38;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #414b38;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 85px);
+    font-weight: normal;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #59664c;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 17px;
+    color: #59664c;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.custom-button {
+    display: inline-block;
+    background-color: #59664c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 3px;
+}
+
+.custom-button:hover {
+    background-color: #414b38;
+    color: white;
+}
+
+.portrait-placeholder {
+    background-color: #e4e5da;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 90px;
+    color: #59664c;
+}
+
+.profile-photo {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.about-section {
+    background-color: #e4e5da;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+h2 {
+    font-size: 44px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.resume-section {
+    padding: 75px 20px;
+}
+
+.resume-section .container {
+    max-width: 900px;
+}
+
+.resume-section h3 {
+    font-size: 28px;
+    margin-top: 45px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #c5c9bb;
+}
+
+.resume-item {
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.resume-item h4 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.resume-item p {
+    margin-bottom: 5px;
+}
+
+.position {
+    font-weight: bold;
+    color: #59664c;
+}
+
+.date {
+    display: block;
+    font-size: 13px;
+    color: #59664c;
+    margin-bottom: 8px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.skills span {
+    background-color: #e4e5da;
+    color: #414b38;
+    padding: 8px 15px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+footer {
+    background-color: #414b38;
+    color: #f7f5ef;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 14px;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+footer a {
+    color: #f7f5ef;
+}
+
+@media (max-width: 767px) {
+    .hero {
+        padding: 50px 0;
+    }
+
+    .portrait-placeholder,
+    .profile-photo {
+        margin-top: 35px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+}
